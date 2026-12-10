@@ -1,4 +1,1 @@
-1 Dec 2026
-  - DT_Fulcher_band/LEVEL data added
-    - Format "isotope""isotope""state".input -> "isotope""isotope""state"_full
-  - Wavelengths are calculated from the energy difference of a3 and d3 states, and converted to wavelength in **air**!
+This is a repository where I store supplementary data related to my research. You are free to use the data as you wish, but please cite the related paper, if you publish results using these data. In each folder, there is a "README.MD" file, that describes from which paper/work the data is from, and how to cite it.
